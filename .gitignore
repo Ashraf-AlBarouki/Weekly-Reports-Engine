@@ -1,0 +1,30 @@
+# Python cache/build output
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+build/
+dist/
+*.egg-info/
+
+# Local app/report state
+.amt_app/
+.processor_cache/
+settings.json
+
+# Generated or source business report workbooks
+00_Master_Code_Map/
+01_Weekly_Raw_Files/
+01_Weekly_Report_Folders/
+02_Master_Weekly_Reports/
+03_Master_Master/
+
+# Workbook templates can be copied in locally without committing business data
+templates/
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+desktop.ini
